@@ -1175,3 +1175,15 @@ time_utc,run,user,mode,source,market,kind,status,attempts,seconds,results,error
 2026-12-13T08:01:14Z,49084622176,u7c851ff58a,check,kayak,www.kayak.com.au,ret,blocked,2,94,0,blocked: Kayak security check
 2026-12-13T09:40:12Z,49093865019,uab7fee9cec,check,kayak,www.he.kayak.com,out,blocked,1,6,0,blocked: Kayak security check
 2026-12-13T09:40:12Z,49093865019,uab7fee9cec,check,kayak,www.kayak.com.au,out,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.he.kayak.com,out,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.he.kayak.com,rt,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.he.kayak.com,ret,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.he.kayak.com,ret,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.he.kayak.com,rt,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.he.kayak.com,out,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.kayak.com.au,out,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.kayak.com.au,out,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.kayak.com.au,ret,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.kayak.com.au,ret,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.kayak.com.au,rt,blocked,1,6,0,blocked: Kayak security check
+2026-12-13T09:40:27Z,49093865019,u7c851ff58a,check,kayak,www.kayak.com.au,rt,blocked,1,6,0,blocked: Kayak security check
