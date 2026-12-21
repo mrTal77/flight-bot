@@ -1590,3 +1590,6 @@ time_utc,run,user,mode,source,market,kind,status,attempts,seconds,results,error
 2026-12-21T19:52:22Z,50884551674,u7c851ff58a,check,kayak,www.he.kayak.com,rt,blocked,2,95,0,blocked: Kayak security check
 2026-12-21T19:52:22Z,50884551674,u7c851ff58a,check,kayak,www.he.kayak.com,rt,blocked,2,95,0,blocked: Kayak security check
 2026-12-21T19:52:22Z,50884551674,u7c851ff58a,check,kayak,www.he.kayak.com,ret,failed,2,169,0,no results parsed
+2026-12-21T19:52:23Z,50884551674,uab7fee9cec,check,kiwi,mcp.kiwi.com,out,ok-after-retry,2,6,0,HTTP 503
+2026-12-21T19:52:23Z,50884551674,uab7fee9cec,check,kayak,www.he.kayak.com,out,failed,2,170,0,no results parsed
+2026-12-21T19:52:23Z,50884551674,uab7fee9cec,check,kayak,www.kayak.com.au,out,failed,2,171,0,no results parsed
