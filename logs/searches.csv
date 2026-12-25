@@ -1778,3 +1778,5 @@ time_utc,run,user,mode,source,market,kind,status,attempts,seconds,results,error
 2026-12-25T13:45:49Z,51794263897,u7c851ff58a,check,kayak,www.he.kayak.com,out,blocked,2,21,0,blocked: Kayak security check
 2026-12-25T13:45:49Z,51794263897,u7c851ff58a,check,kayak,www.he.kayak.com,ret,blocked,2,21,0,blocked: Kayak security check
 2026-12-25T13:45:49Z,51794263897,u7c851ff58a,check,kayak,www.he.kayak.com,rt,blocked,2,95,0,blocked: Kayak security check
+2026-12-25T13:46:57Z,51794263897,uab7fee9cec,check,kayak,www.kayak.com.au,out,failed,2,170,0,no results parsed
+2026-12-25T13:46:57Z,51794263897,uab7fee9cec,check,kayak,www.he.kayak.com,out,failed,2,170,0,no results parsed
