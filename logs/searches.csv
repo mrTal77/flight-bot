@@ -2168,3 +2168,11 @@ time_utc,run,user,mode,source,market,kind,status,attempts,seconds,results,error
 2027-01-01T23:38:37Z,53217147809,uab7fee9cec,check,kayak,www.kayak.com.au,out,failed,2,170,0,no results parsed
 2027-01-02T00:49:33Z,53224947352,uab7fee9cec,check,kayak,www.he.kayak.com,out,failed,2,170,0,no results parsed
 2027-01-02T00:49:33Z,53224947352,uab7fee9cec,check,kayak,www.kayak.com.au,out,failed,2,171,0,no results parsed
+2027-01-02T00:49:32Z,53224947352,u7c851ff58a,check,kayak,www.he.kayak.com,rt,blocked,1,7,0,blocked: Kayak security check
+2027-01-02T00:49:32Z,53224947352,u7c851ff58a,check,kayak,www.he.kayak.com,out,blocked,1,7,0,blocked: Kayak security check
+2027-01-02T00:49:32Z,53224947352,u7c851ff58a,check,kayak,www.kayak.com.au,out,blocked,1,6,0,blocked: Kayak security check
+2027-01-02T00:49:32Z,53224947352,u7c851ff58a,check,kayak,www.kayak.com.au,out,blocked,1,6,0,blocked: Kayak security check
+2027-01-02T00:49:32Z,53224947352,u7c851ff58a,check,kayak,www.he.kayak.com,ret,blocked,2,94,0,blocked: Kayak security check
+2027-01-02T00:49:32Z,53224947352,u7c851ff58a,check,kayak,www.he.kayak.com,rt,blocked,2,95,0,blocked: Kayak security check
+2027-01-02T00:49:32Z,53224947352,u7c851ff58a,check,kayak,www.he.kayak.com,out,blocked,2,95,0,blocked: Kayak security check
+2027-01-02T00:49:32Z,53224947352,u7c851ff58a,check,kayak,www.he.kayak.com,ret,failed,2,169,0,no results parsed
